@@ -1,0 +1,24 @@
+{
+  "short_name": "DNA Point",
+  "name": "DNA-Point",
+  "description": "A loyalty points application for users to collect points and redeem rewards, and for admins to validate redemptions via QR code scanning.",
+  "icons": [
+    {
+      "src": "http://in2it-service.com/DNA/dna-logo.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "http://in2it-service.com/DNA/dna-logo.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#e6008a",
+  "background_color": "#ffffff",
+  "scope": "/"
+}

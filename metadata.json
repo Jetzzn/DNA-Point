@@ -1,0 +1,7 @@
+{
+  "name": "DNA-Point",
+  "description": "A loyalty points application for users to collect points and redeem rewards, and for admins to validate redemptions via QR code scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
